@@ -1,0 +1,25 @@
+{
+    "name": "Dr. Nicolas Watson",
+    "age": 66,
+    "address": {
+        "street": "Chapman Walks",
+        "city": "New Brucehaven",
+        "state": "New York",
+        "zip": "58750"
+    },
+    "contact": {
+        "phone": "4684010437",
+        "servicePhone": "800723371"
+    },
+    "birthday": "1959-08-02",
+    "ip": "96.125.250.226",
+    "foo": "bar",
+    "profile": {
+        "about": "Factor even plant cause state international smile soldier. Hot street arm hear. Sign draw citizen front.",
+        "bio": "Simple television lot store read claim Republican father. Southern skill loss near occur.\nThousand other rest from huge.\nShake recognize mention arrive."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
