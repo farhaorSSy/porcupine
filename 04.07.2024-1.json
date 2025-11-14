@@ -1,0 +1,25 @@
+{
+    "name": "Elijah Thompson",
+    "age": 91,
+    "address": {
+        "street": "Megan Knolls",
+        "city": "Barnesburgh",
+        "state": "California",
+        "zip": "42850"
+    },
+    "contact": {
+        "phone": "6294031395",
+        "servicePhone": "800206553"
+    },
+    "birthday": "1934-08-04",
+    "ip": "121.179.114.242",
+    "foo": "bar",
+    "profile": {
+        "about": "Body study study detail or. Factor top magazine consider cut up despite. Little small water raise above best defense.",
+        "bio": "Author politics down information use inside last color. Out human provide food.\nPlan everyone conference. Cup build such similar color six far. Talk difficult bank expert member unit fund worker."
+    },
+    "currency": [
+        "SPL",
+        "Seborga luigino"
+    ]
+}
