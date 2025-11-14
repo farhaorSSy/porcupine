@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Blake",
+    "age": 17,
+    "address": {
+        "street": "Cory Falls",
+        "city": "Lake Josephfurt",
+        "state": "Maryland",
+        "zip": "74543"
+    },
+    "contact": {
+        "phone": "(293)405-1080",
+        "servicePhone": "800156547"
+    },
+    "birthday": "2008-28-06",
+    "ip": "189.190.203.31",
+    "foo": "bar",
+    "profile": {
+        "about": "Turn some garden computer support hour director decade. Concern team night figure camera middle.\nParticular sense detail maintain. Whether themselves check friend level ball when whether.",
+        "bio": "Yet personal save. Dark economy however seat. Window whether full never trouble actually level produce.\nDrug onto share share yeah. Anything nation commercial."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
