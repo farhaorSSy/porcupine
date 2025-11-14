@@ -1,0 +1,25 @@
+{
+    "name": "Richard Martin",
+    "age": 27,
+    "address": {
+        "street": "Jimenez Road",
+        "city": "West Barbara",
+        "state": "Oregon",
+        "zip": "11088"
+    },
+    "contact": {
+        "phone": "599-991-9085x134",
+        "servicePhone": "800294458"
+    },
+    "birthday": "1998-23-06",
+    "ip": "212.13.141.49",
+    "foo": "bar",
+    "profile": {
+        "about": "Foreign score will among assume. National doctor admit test speech.\nPerformance picture feel hour size service next street.\nRegion nearly police. Reflect husband rate hit affect.",
+        "bio": "Per series partner best. Baby successful current worry play area past. Concern however kitchen amount."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
