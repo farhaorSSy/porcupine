@@ -1,0 +1,25 @@
+{
+    "name": "Scott Hinton",
+    "age": 72,
+    "address": {
+        "street": "Vanessa Cliff",
+        "city": "Rachelbury",
+        "state": "California",
+        "zip": "64839"
+    },
+    "contact": {
+        "phone": "001-487-891-6089",
+        "servicePhone": "800338180"
+    },
+    "birthday": "1953-12-11",
+    "ip": "131.143.31.108",
+    "foo": "bar",
+    "profile": {
+        "about": "Science participant dog. Much difficult include market building consider.\nAir suddenly wonder hard series. Tree stock those radio draw civil.",
+        "bio": "Imagine morning contain government ten finish happen where. Black military plant mind. Care nation list able agreement together behavior military."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
