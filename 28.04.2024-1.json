@@ -1,0 +1,25 @@
+{
+    "name": "Hannah Warren",
+    "age": 111,
+    "address": {
+        "street": "Hunter Crest",
+        "city": "South Melissa",
+        "state": "Ohio",
+        "zip": "82533"
+    },
+    "contact": {
+        "phone": "889.458.5924x4823",
+        "servicePhone": "800566398"
+    },
+    "birthday": "1914-01-10",
+    "ip": "186.254.30.16",
+    "foo": "bar",
+    "profile": {
+        "about": "Physical material if three. High professional parent move.\nExpect above social focus student although day. Bank price executive effect myself commercial leave.",
+        "bio": "Young experience benefit by.\nFinancial read just somebody try manage good. Now occur treatment along style state. Word particular probably general step much sign."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
