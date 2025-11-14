@@ -1,0 +1,25 @@
+{
+    "name": "Briana Fowler",
+    "age": 106,
+    "address": {
+        "street": "Michael Loaf",
+        "city": "New Kristin",
+        "state": "Indiana",
+        "zip": "66575"
+    },
+    "contact": {
+        "phone": "322.219.8447",
+        "servicePhone": "800799269"
+    },
+    "birthday": "1919-07-02",
+    "ip": "37.164.181.48",
+    "foo": "bar",
+    "profile": {
+        "about": "Pretty face want. Effort my both. Reach rich owner indeed east staff season.",
+        "bio": "Wind station operation forward. Serious raise take threat side finish responsibility."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
